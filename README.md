@@ -1,5 +1,7 @@
 # The Mahler measure of integer polynomials with at most five terms
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25564683.svg)](https://doi.org/10.5281/zenodo.25564683)
+
 ### 📄 [Read the full paper (PDF)](paper/five-term.pdf)
 
 **Musa Hyder** · Independent Researcher · ORCID [0009-0005-4038-0305](https://orcid.org/0009-0005-4038-0305) · version 1.0.0 · 23 December 2026
@@ -80,7 +82,12 @@ The PDF builds with any TeX Live or MiKTeX installation. It uses the `amsart` cl
 
 ## Citation
 
-See `CITATION.cff`. Zenodo assigns the DOI when the GitHub release is archived. This repository contains no DOI until then.
+Version 1.0.0 is archived on Zenodo with DOI [10.5281/zenodo.25564683](https://doi.org/10.5281/zenodo.25564683). To cite all versions, use the concept DOI [10.5281/zenodo.25564682](https://doi.org/10.5281/zenodo.25564682), which always resolves to the latest version. See also `CITATION.cff`.
+
+```
+M. Hyder, The Mahler measure of integer polynomials with at most five terms, preprint, version 1.0.0 (2026),
+Zenodo, doi:10.5281/zenodo.25564683.
+```
 
 ## Licence
 
