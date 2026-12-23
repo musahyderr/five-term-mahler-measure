@@ -15,8 +15,8 @@
 \DeclareMathOperator{\arcosh}{arcosh}
 \DeclareMathOperator{\arsinh}{arsinh}
 
-% ---- release metadata: set RELEASE-DATE to the actual release date ----
-\newcommand{\releasedate}{RELEASE-DATE}
+% Version date
+\newcommand{\releasedate}{23 December 2026}
 \newcommand{\authoremail}{musahyder7@gmail.com}
 
 \title{The Mahler measure of integer polynomials with at most five terms}
@@ -58,7 +58,7 @@ Table~\ref{tab:list}. In particular there are exactly seven in $(1,1.23]$, exact
 $[1.2487,5/4]$.
 \end{theorem}
 
-\begin{table}[ht]\centering\small
+\begin{table}[ht]\centering\small\setlength{\tabcolsep}{3.4pt}
 \begin{tabular}{rlllc}
 \toprule
 & $M$ (truncated) & reduced signed rows $(n,j,a,b)$ & noncyclotomic part & exterior roots\\
@@ -176,7 +176,7 @@ $\bigl|\int_0^ch_k(t)\cos(\ell jt)\,dt\bigr|\le2c/(0.95\,k)^2$.
 \end{lemma}
 \begin{proof}
 By concavity $2\cos t-1\ge1-t/c$ on $[0,c]$. With $y_0=\frac12\sqrt{1-t/c}\le\frac12$,
-$g=2\arsinh\sqrt{(\cos t-\frac12)/2}\ge2\arsinh y_0\ge2y_0(1-y_0^2/6)\ge\frac{23}{24}\sqrt{1-t/c}$. Substituting
+\[g=2\arsinh\sqrt{(\cos t-\frac12)/2}\ge2\arsinh y_0\ge2y_0(1-y_0^2/6)\ge\frac{23}{24}\sqrt{1-t/c}.\] Substituting
 $1-t/c=w^2$, $\int_0^ce^{-kg}\,dt\le2c\int_0^\infty we^{-23kw/24}\,dw=2c\,(24/23)^2k^{-2}\le2c/(0.95k)^2$.
 \end{proof}
 
@@ -186,7 +186,7 @@ $j$.
 \end{lemma}
 \begin{proof}
 Extend $r$ by $r(2\pi-t)=r(t)$. As $\ell j\in\Z$, the substitution $t\mapsto2\pi-t$ gives
-$\int_c^\pi\cos(kr)\cos(\ell jt)\,dt=\frac12\operatorname{Re}\int_c^{2\pi-c}e^{i\phi(t)}\,dt$ with $\phi=kr-\ell jt$.
+\[\int_c^\pi\cos(kr)\cos(\ell jt)\,dt=\frac12\operatorname{Re}\int_c^{2\pi-c}e^{i\phi(t)}\,dt\] with $\phi=kr-\ell jt$.
 Differentiating $\cos r=\frac12+\cos t$ gives $r'=\sin t/\sin r$ and, with $C=\cos t$,
 $r''=-(1+C/2+C^2)/(2\sin^3r)\le-\frac{15}{32}$, because $1+C/2+C^2\ge\frac{15}{16}$ and $0<\sin r\le1$. Thus
 $\phi''\le-k\gamma$, $\phi'$ decreases from $+\infty$ to $-\infty$, and $\phi$ has a unique maximum at some $t_*$.
@@ -248,7 +248,7 @@ $m(P)\ge130\log2\cdot D/(720n)>D/(8n)$, since $130\log2>90$.
 $F_2=B(x^3)/B(x)\in\Z[x]$; modulo $3$, $\bar F_2=\bar B^2$. Then $F_1F_2=B(x^3)$ has $\|\cdot\|\le4$ and degree $6n$, and
 \eqref{eq:res} with $e=2$ gives $m(P)\ge2\log(3/2)\,D/(6n)>D/(8n)$.
 
-\section{Coefficients with $|ab|>1$}\label{sec:big}
+\section{Coefficients with \texorpdfstring{$|ab|>1$}{|ab| > 1}}\label{sec:big}
 \begin{lemma}[Torsion]\label{lem:tors}
 Let $|ab|>1$ and $n\ge12$. Every root of unity $z$ with $P_{n,j,a,b}(z)=0$ satisfies $z^{12}=1$; only $z=\pm1$ can be a
 multiple root, and then with multiplicity exactly $2$. Consequently $D\ge2n-4$, and $D\ge2n-6$ when $a,b$ are both even.
@@ -342,7 +342,7 @@ FLINT, an exact cyclotomic test, and Arb root enclosures with the working precis
 separated from $1$ and from $T$. Values are identified by equality of the noncyclotomic parts up to $x\mapsto-x$;
 distinct values have disjoint enclosures.
 \end{enumerate}
-At $T=5/4$ the last two agree case by case: $674+12146$ cases exceed $5/4$, $6+20$ have measure one, and the remaining
+At $T=5/4$ the last two agree case by case: $674+12\,146$ cases exceed $5/4$, $6+20$ have measure one, and the remaining
 $34$ signed rows fall into the fifteen classes of Table~\ref{tab:list}. At $T=1.23$ all three agree, with $18$ signed rows
 in seven classes. The checker \texttt{check.py} is also tested against deliberate corruptions: each of $33$ altered
 copies (\texttt{adverse.py}, \texttt{mutations.py}) is rejected by a named test, except two documented equivalent
@@ -373,9 +373,9 @@ $\|h\|_\infty<N/2$ forces $h=0$ by uniqueness of base-$N$ expansions with balanc
 If $m(P)>0$, then $m(P_r)>0$ once $q(r)$ is large, so $m(P_r)\ge\log\lambda_L$ by Theorem~\ref{thm:min}; letting
 $q(r)\to\infty$ gives $m(P)\ge\log\lambda_L$. If $1<M(P)<5/4$, then $M(P_r)\in(1,5/4)$ once $q(r)$ is large, and by
 Theorem~\ref{thm:list} such values form a finite set; a convergent sequence in a finite set is eventually constant, so
-$M(P)$ is one of the fifteen values. Since no value lies in $[1.2487,5/4)$, every closed interval $(1,T]$ with $T<5/4$ is
-covered, in particular $T=1.23$, $1.231$ and $1.249$. (Convergence alone would not decide a closed endpoint without such
-a gap above it.)
+$M(P)$ is one of the fifteen values. This settles every interval $(1,T]$ with $1<T<5/4$, including
+$T=1.23$, $1.231$ and $1.249$. At $T=5/4$ the specialisations might approach the endpoint from above,
+so this argument alone does not decide that endpoint in several variables.
 \end{proof}
 
 \section{Relation to earlier work}\label{sec:lit}

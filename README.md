@@ -1,6 +1,8 @@
 # The Mahler measure of integer polynomials with at most five terms
 
-**Musa Hyder** · Independent Researcher · ORCID [0009-0005-4038-0305](https://orcid.org/0009-0005-4038-0305) · version 1.0.0
+### 📄 [Read the full paper (PDF)](paper/five-term.pdf)
+
+**Musa Hyder** · Independent Researcher · ORCID [0009-0005-4038-0305](https://orcid.org/0009-0005-4038-0305) · version 1.0.0 · 23 December 2026
 
 Correspondence: musahyder7@gmail.com
 
@@ -24,7 +26,7 @@ No lower bound on the house is assumed, and no Salem hypothesis. Nine of the fif
 | Path | Contents |
 |---|---|
 | `paper/five-term.tex` | LaTeX source of the preprint |
-| `paper/five-term.pdf` | compiled preprint (added at release) |
+| `paper/five-term.pdf` | compiled preprint |
 | `paper/build.sh`, `paper/build.ps1` | build the PDF (`pdflatex`, two passes) |
 | `verification/check.py` | exact finite proof at T = 1.23, Python standard library only |
 | `verification/adverse.py` | corrupted copies of `check.py`, each of which must be rejected |
