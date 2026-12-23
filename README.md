@@ -95,5 +95,7 @@ The manuscript, LaTeX source and documentation are licensed under CC BY 4.0; the
 
 ## Acknowledgements
 
+I thank Shiwei Chen (Nanjing Tech University) for comments on an earlier proof outline, an independent check of the original finite cases through 1.23, and an observation about the multivariable extension via Boyd–Lawton specialization. That check did not cover the full proof or the extended list up to 5/4.
+
 The author acknowledges the assistance of AI tools in mathematical exploration, verification and manuscript preparation, and takes responsibility for the final content. AI-assisted checks are not peer review.
 Authors personal statement: one of the finest and most clean statements i have ever used please be sure to tell me more ideas on this! one step closer to the unsolved 90+ conj.
