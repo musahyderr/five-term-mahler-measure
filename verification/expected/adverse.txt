@@ -1,0 +1,9 @@
+Rejected bad length
+Rejected missing order
+Rejected raised margin
+Rejected wrong real bin
+Rejected wrong complex bin
+Rejected wrong pair formula
+Rejected dropped sign
+Rejected omitted extra heights
+Rejected missed unit edge

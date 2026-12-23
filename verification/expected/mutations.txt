@@ -1,0 +1,26 @@
+sign: Lehmer coefficient                                   rejected by named tag 'lehmer key'
+sign: BINS row b                                           rejected by named tag 'real enclosure'
+sign: BINS row a (equivalent row)                          rejected by named tag 'real enclosure'
+sign: middle coefficient in five()                         rejected by named tag 'real enclosure'
+sign: Graeffe step                                         rejected by named tag 'squaring'
+sign: four-term reciprocity sign                           rejected by named tag 'four inventory'
+sign: twist in residual()                                  rejected by named tag 'residual threshold'
+threshold 1.23->1.24 everywhere                            rejected by named tag 'threshold'
+threshold 1.23->1.22 everywhere                            rejected by named tag 'bin'
+threshold 1.23->1.24 in above() only                       rejected by named tag 'graeffe threshold'
+threshold 1.23->1.22 in above() only                       rejected by named tag 'graeffe threshold'
+threshold 1.23->1.24 in residual() only                    rejected by named tag 'residual threshold'
+threshold 1.23->1.22 in residual() only                    rejected by named tag 'residual threshold'
+threshold 1.23->1.24 in constants() only                   rejected by named tag 'threshold'
+threshold 1.23->1.22 in constants() only                   EQUIVALENT, output identical (weakens a fixed true rational inequality; 'threshold pin' still checks the 1.23 margin)
+threshold 1.23->1.24 in bin guard only                     rejected by named tag 'bin threshold'
+threshold 1.23->1.22 in bin guard only                     rejected by named tag 'bin'
+residue: modulus 12 -> 11 in folding                       rejected by named tag 'loss'
+residue: one term folded with wrong sign                   rejected by named tag 'loss histogram'
+residue: skip pairs with gcd(n,j)>1 instead of gcd(n,j,12)>1 rejected by named tag 'loss histogram'
+residue: drop b=+-7                                        rejected by named tag 'loss histogram'
+residue: phi(12) weight doubled                            rejected by named tag 'loss'
+residue: loss bound relaxed                                EQUIVALENT, output identical (the inline loss line is redundant; 'loss6 parity' still checks loss<=4 or (loss 6, a and b even))
+residue: histogram entry                                   rejected by named tag 'loss histogram'
+mutations: 24, failures: 0
+PASS

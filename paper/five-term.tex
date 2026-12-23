@@ -1,0 +1,426 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\DeclareMathOperator{\arcosh}{arcosh}
+\DeclareMathOperator{\arsinh}{arsinh}
+
+% ---- release metadata: set RELEASE-DATE to the actual release date ----
+\newcommand{\releasedate}{RELEASE-DATE}
+\newcommand{\authoremail}{musahyder7@gmail.com}
+
+\title{The Mahler measure of integer polynomials with at most five terms}
+\author{Musa Hyder}
+\address{Independent Researcher}
+\email{\authoremail}
+\date{Version 1.0.0, \releasedate}
+\hypersetup{pdftitle={The Mahler measure of integer polynomials with at most five terms},pdfauthor={Musa Hyder}}
+
+\begin{document}
+\begin{abstract}
+Let $P\in\Z[x]$ be nonzero with at most five nonzero coefficients, of any degree and any coefficient size, reducible or
+not. We prove that $M(P)>1$ implies $M(P)\ge\lambda_L=1.17628\ldots$, Lehmer's number, and determine the polynomials
+attaining equality. We also determine every value of $M(P)$ in $(1,5/4]$: there are exactly fifteen, seven of them in
+$(1,1.23]$. No restriction on the house and no Salem hypothesis is imposed. By Lawton's specialisation theorem the
+lower bound, and the list below $5/4$, hold for integer Laurent polynomials in any number of variables; in Chen's
+notation, $b(5)=\log\lambda_L$.
+\end{abstract}
+\maketitle
+
+\section{Results}
+For $P=c\prod_i(x-\alpha_i)\in\mathbb C[x]$ let $M(P)=|c|\prod_i\max(1,|\alpha_i|)$ and $m(P)=\log M(P)$; for a Laurent
+polynomial in $k$ variables, $m(P)=\int_{\T^k}\log|P|\,d\mu$ with $\mu$ the Haar probability measure. A polynomial has
+\emph{at most five terms} if at most five of its coefficients are nonzero. Let $\lambda_L$ be the root $>1$ of Lehmer's
+polynomial $L(x)=x^{10}+x^9-x^7-x^6-x^5-x^4-x^3+x+1$, and for $0<j<n$ with $\gcd(n,j)=1$ and nonzero integers $a,b$ put
+\[
+P_{n,j,a,b}(x)=x^{2n}+a\,(x^{n+j}+x^{n-j})+b\,x^n+1 .
+\]
+
+\begin{theorem}\label{thm:min}
+If $P\in\Z[x]$ is nonzero, has at most five terms and $M(P)>1$, then $M(P)\ge\lambda_L$. Equality holds exactly for
+$P=\pm x^rF(\epsilon x^g)$ with $r\ge0$, $g\ge1$, $\epsilon=\pm1$ and $F\in\{L\Phi_6,\ L\Phi_{10}\}$, where
+$L\Phi_6=x^{12}-x^7-x^6-x^5+1$ and $L\Phi_{10}=x^{14}-x^{11}-x^7-x^3+1$.
+\end{theorem}
+
+\begin{theorem}\label{thm:list}
+The values $M(P)\in(1,5/4]$, for $P$ as in Theorem~\ref{thm:min}, are exactly the fifteen numbers in
+Table~\ref{tab:list}. In particular there are exactly seven in $(1,1.23]$, exactly eight in $(1,1.231]$, and none in
+$[1.2487,5/4]$.
+\end{theorem}
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{rlllc}
+\toprule
+& $M$ (truncated) & reduced signed rows $(n,j,a,b)$ & noncyclotomic part & exterior roots\\
+\midrule
+1&1.1762808182&$(6,1,-1,-1),(6,1,1,-1),(7,4,-1,-1),(7,4,1,1)$&$L(\pm x)$&1\\
+2&1.2000265239&$(10,9,-1,-1),(10,9,1,-1)$&degree 14&1\\
+3&1.2026167436&$(7,5,-1,-1),(7,5,-1,1)$&degree 14&1\\
+4&1.2163916611&$(5,1,-1,-1),(5,1,-1,1),(9,8,-1,-1),(9,8,1,1)$&degree 10&1\\
+5&1.2242789072&$(9,1,1,-1),(9,1,1,1)$&degree 16&2\\
+6&1.2255034241&$(11,7,1,-1),(11,7,1,1)$&degree 18&2\\
+7&1.2277855586&$(9,2,-1,1),(9,2,1,-1)$&degree 12&2\\
+8&1.2303914344&$(5,2,-1,-1),(5,2,1,1)$&degree 10&1\\
+9&1.2363179318&$(8,7,-1,-1),(8,7,1,-1)$&degree 16&1\\
+10&1.2434776186&$(9,4,-1,1),(9,4,1,-1)$&degree 16&2\\
+11&1.2448024454&$(11,8,-1,1),(11,8,1,-1)$&degree 22&2\\
+12&1.2449016800&$(16,15,-1,1),(16,15,1,1)$&degree 28&2\\
+13&1.2451811382&$(12,1,-1,-1),(12,1,1,-1)$&degree 22&3\\
+14&1.2456023171&$(13,11,1,-1),(13,11,1,1)$&degree 22&2\\
+15&1.2486111656&$(13,6,-1,-1),(13,6,1,1)$&degree 22&3\\
+\bottomrule
+\end{tabular}
+\caption{All Mahler measures in $(1,5/4]$ of integer polynomials with at most five terms, with every reduced signed row
+(\S\ref{sec:red}) attaining them. Each value is enclosed in a certified interval of radius below $10^{-11}$, and the
+fifteen intervals are pairwise disjoint. Rows with one exterior root are Salem numbers. No four-term polynomial occurs.}
+\label{tab:list}
+\end{table}
+
+\begin{corollary}\label{cor:multi}
+Let $P\in\Z[x_1^{\pm1},\dots,x_k^{\pm1}]$, $k\ge1$, be nonzero with at most five terms. Then $m(P)=0$ or
+$M(P)\ge\lambda_L$. If $1<M(P)<5/4$, then $M(P)$ is one of the fifteen numbers in Table~\ref{tab:list}; in particular the
+lists for $(1,1.23]$, $(1,1.231]$ and $(1,1.249]$ hold unchanged in any number of variables.
+\end{corollary}
+
+Chen~\cite[\S4.1]{Chen} defines $b(k)$ as the infimum of positive logarithmic Mahler measures of integral polynomials
+with at most $k$ terms in any finite number of variables. He proves $b(2)=\log2$ and $b(3)=b(4)=\log\theta_0$, where
+$\theta_0=1.3247\ldots$ is the real root of $x^3-x-1$ (the case $k=4$ via Dobrowolski~\cite[Prop.~2]{Dob06}), and shows
+$b(k)\le\log\lambda_L$ for $k\ge5$. Corollary~\ref{cor:multi} gives $b(5)=\log\lambda_L$, attained.
+
+\emph{Method.} Smyth's theorem and the Akhtari--Vaaler coefficient bound reduce the problem to $P_{n,j,a,b}$ with
+$|a|\le4$ and $|b|\le7$ (\S\ref{sec:red}). For $|a|=|b|=1$, a Fourier expansion along a curve on the torus with a
+van der Corput-type bound gives $m(P)\to m(x+x^{-1}+y+y^{-1}+1)$ at the rate $n^{-3/2}$, uniformly in $j$
+(\S\ref{sec:unit}). For $|ab|>1$, reduction modulo $2$ or $3$ makes the noncyclotomic part divide a product of
+binomials, and the integrality of a resultant forces $m(P)\gg1$ (\S\S\ref{sec:res}--\ref{sec:big}). Four terms are
+treated in \S\ref{sec:four}; the remaining finitely many cases are verified exactly (\S\ref{sec:fin}).
+
+\section{Reduction}\label{sec:red}
+Fix $T\in(1,5/4]$ and let $P\in\Z[x]$ have at most five terms and $1<M(P)\le T$. Removing a monomial factor and
+changing sign do not change $M$.
+
+\begin{lemma}\label{lem:end}
+The end coefficients of $P$ are $\pm1$, and $M(P)\ne5/4$.
+\end{lemma}
+\begin{proof}
+Both end coefficients have modulus at most $M(P)<2$. So $\pm P$ is monic and its roots are algebraic integers;
+$\beta=\prod_{|\alpha|>1}\alpha$ is an algebraic integer, hence so is $M(P)^2=\beta\bar\beta$. A rational algebraic
+integer lies in $\Z$, and $25/16\notin\Z$.
+\end{proof}
+Hence $M(P)<5/4$ when $T=5/4$; below, strict inequalities $M(P)<5/4$ are used.
+
+\emph{Reciprocity.} By Smyth~\cite{Smyth71} (see \cite[\S5.1]{SmythSurvey}), an irreducible monic $f\in\Z[x]$, $f\ne x$,
+with $f^*\ne\pm f$, where $f^*(x)=x^{\deg f}f(1/x)$, has $M(f)\ge\theta_0>5/4$. Every irreducible factor $f$ of $P$ has
+$M(f)\ge1$ and $\prod_fM(f)^{e_f}=M(P)<\theta_0$, so $f^*=\pm f$ for each $f$, and therefore $P^*=\pm P$.
+
+\emph{Coefficient box.} Akhtari and Vaaler~\cite[Thm.~1.1]{AV}: if $P=\sum_{i=0}^{N}c_ix^{m_i}$ with
+$m_0<\dots<m_N$, then $|c_i|\le\binom NiM(P)$, the index being the position among the occupied exponents.
+
+\emph{Shape.} If $P^*=\pm P$, its exponents $0=e_0<\dots<e_s=d$ satisfy $e_i+e_{s-i}=d$ and $p_{e_{s-i}}=\pm p_{e_i}$
+with a single sign. One term gives $M\in\Z$ and two terms give $x^d\pm1$, so $M=1$. Three terms give $x^{2r}+ax^r+1$ with
+$|a|\le2M<3$, so $M=1$. With five terms the middle exponent is paired with itself, which forces the sign $+$; writing
+$d=2n'$, $e_1=n'-j'$ and substituting $x$ for $x^g$, $g=\gcd(n',j')$ (the roots of $F(x^g)$ are the $g$th roots of those
+of $F$, so $M$ is unchanged), we obtain $P=P_{n,j,a,b}$ with $\gcd(n,j)=1$, and the box gives $|a|\le4M<5$ and
+$|b|\le6M<7.5$, so $1\le|a|\le4$ and $1\le|b|\le7$. With four terms the pairing gives
+$x^d+ax^{d-e}+\sigma ax^e+\sigma$ with $\sigma=\pm1$, $0<2e<d$, $\gcd(d,e)=1$, and $1\le|a|\le3M<3.75$; if $|a|=1$ it
+equals $(x^{d-e}+\sigma a)(x^e+a)$ and $M=1$.
+
+Dobrowolski~\cite[Prop.~2]{Dob06} proves that a monic quadrinomial with nonzero constant term that is not a product of
+cyclotomic polynomials has $M\ge\theta_0$; this disposes of four terms. Section~\ref{sec:four} gives a self-contained
+argument, which together with \S\ref{sec:fin} serves as an independent check.
+
+\section{Unit coefficients: a uniform estimate}\label{sec:unit}
+Let $|a|=|b|=1$. On $x=e^{i\theta}$, $-bx^{-n}P(x)=2\cos s-1-2\cos t$ with $s=j\theta+\alpha$, $t=n\theta+\beta$,
+$e^{i\alpha}=-ab$ and $e^{i\beta}=b$. Let $c=\pi/3$. For $0\le t\le c$ let $g(t)=\arcosh(\tfrac12+\cos t)$ and
+$h_k(t)=e^{-kg(t)}$; for $c\le t\le\pi$ let $g(t)=0$, $r(t)=\arccos(\tfrac12+\cos t)\in[0,2\pi/3]$ and
+$h_k(t)=\cos(kr(t))$; extend evenly and $2\pi$-periodically. With $J=\frac1\pi\int_0^cg(t)\,dt$,
+\begin{equation}\label{eq:series}
+m(P)-J=-\frac2\pi\sum_{\ell\ge1}\frac{\cos(\ell(n\alpha-j\beta))}{\ell n}\,I_\ell,\qquad
+I_\ell=\int_0^\pi h_{\ell n}(t)\cos(\ell jt)\,dt .
+\end{equation}
+
+\emph{Derivation.} For fixed $t$, $2\cos s-(1+2\cos t)=e^{-is}(e^{is}-z_+)(e^{is}-z_-)$ with $z_\pm=e^{\pm g}$ when
+$t\le c$ and $z_\pm=e^{\pm ir}$ when $t\ge c$. Hence $G(s,t):=\log|2\cos s-1-2\cos t|=g(t)+\log|1-ze^{is}|+\log|1-ze^{-is}|$,
+with $z=e^{-g}$, respectively $z=e^{\pm ir}$ in the two factors. For $\frac12\le\rho<1$ let $G_\rho$ be the same
+expression with $z$ replaced by $\rho z$; then $G_\rho=g-2\sum_{k\ge1}\rho^kh_k(t)\cos(ks)/k$, absolutely convergent.
+Averaging over $\theta$: $h_k(n\theta+\beta)$ has period $2\pi/n$ in $\theta$ and $\gcd(n,j)=1$, so the mean of
+$h_k(n\theta+\beta)\cos(k(j\theta+\alpha))$ vanishes unless $k=\ell n$, in which case it equals
+$\frac1\pi I_\ell\cos(\ell(n\alpha-j\beta))$; the mean of $g(n\theta+\beta)$ is $J$. The identity
+$|1-\rho z|^2-\rho|1-z|^2=(1-\rho)(1-\rho|z|^2)\ge0$ for $|z|\le1$ gives $G-\log2\le G_\rho\le g+2\log2$. As $G$ is
+integrable, dominated convergence as $\rho\uparrow1$ yields \eqref{eq:series}, whose right side converges absolutely by
+Lemmas~\ref{lem:damped} and~\ref{lem:osc}.
+
+\begin{lemma}[Mean]\label{lem:mean}
+$J\ge\frac14+\frac3{4096}-\frac1{6144}-\frac9{24\cdot128\cdot256}>0.25055$.
+\end{lemma}
+\begin{proof}
+Put $y=2\sin(t/2)$ and $z=\sqrt{1-y^2}$. Then $\frac12+\cos t=1+z^2/2$, $g=2\arsinh(z/2)$, $dt=dy/\sqrt{1-y^2/4}$, and
+$J=\frac1\pi\int_0^12\arsinh(z/2)(1-y^2/4)^{-1/2}\,dy$. Use $2\arsinh(z/2)\ge z-z^3/24\ge0$, $(1-u)^{-1/2}\ge1+u/2+3u^2/8$
+with $u=y^2/4$, and $\frac1\pi\int_0^1zy^{2i}dy=\frac14,\frac1{16},\frac1{32}$,
+$\frac1\pi\int_0^1z^3y^{2i}dy=\frac3{16},\frac1{32},\frac3{256}$ for $i=0,1,2$ (substitute $y=\sin v$). The terms
+$\frac1{128}$ and $-\frac1{24}\cdot\frac3{16}$ cancel.
+\end{proof}
+Numerically $J=0.2513304337\ldots=m(x+x^{-1}+y+y^{-1}+1)$; only Lemma~\ref{lem:mean} is used below.
+
+\begin{lemma}[Damped arc]\label{lem:damped}
+$\bigl|\int_0^ch_k(t)\cos(\ell jt)\,dt\bigr|\le2c/(0.95\,k)^2$.
+\end{lemma}
+\begin{proof}
+By concavity $2\cos t-1\ge1-t/c$ on $[0,c]$. With $y_0=\frac12\sqrt{1-t/c}\le\frac12$,
+$g=2\arsinh\sqrt{(\cos t-\frac12)/2}\ge2\arsinh y_0\ge2y_0(1-y_0^2/6)\ge\frac{23}{24}\sqrt{1-t/c}$. Substituting
+$1-t/c=w^2$, $\int_0^ce^{-kg}\,dt\le2c\int_0^\infty we^{-23kw/24}\,dw=2c\,(24/23)^2k^{-2}\le2c/(0.95k)^2$.
+\end{proof}
+
+\begin{lemma}[Oscillatory arc]\label{lem:osc}
+Let $k=\ell n$ and $\gamma=15/32$. Then $\bigl|\int_c^\pi\cos(kr(t))\cos(\ell jt)\,dt\bigr|\le2/\sqrt{k\gamma}$, for every
+$j$.
+\end{lemma}
+\begin{proof}
+Extend $r$ by $r(2\pi-t)=r(t)$. As $\ell j\in\Z$, the substitution $t\mapsto2\pi-t$ gives
+$\int_c^\pi\cos(kr)\cos(\ell jt)\,dt=\frac12\operatorname{Re}\int_c^{2\pi-c}e^{i\phi(t)}\,dt$ with $\phi=kr-\ell jt$.
+Differentiating $\cos r=\frac12+\cos t$ gives $r'=\sin t/\sin r$ and, with $C=\cos t$,
+$r''=-(1+C/2+C^2)/(2\sin^3r)\le-\frac{15}{32}$, because $1+C/2+C^2\ge\frac{15}{16}$ and $0<\sin r\le1$. Thus
+$\phi''\le-k\gamma$, $\phi'$ decreases from $+\infty$ to $-\infty$, and $\phi$ has a unique maximum at some $t_*$.
+
+\emph{Change of variables.} On the branch $[t_*,t_1)$, $t_1=2\pi-c$, the map $t\mapsto v=\phi(t_*)-\phi(t)$ is $C^1$
+and strictly increasing onto $[0,V)$, with $dv/dt=|\phi'(t)|>0$ for $t>t_*$. Its inverse has derivative
+$w(v)=1/|\phi'(t(v))|$, so $\int_{t(E)}dt=\int_Ew(v)\,dv$ for every measurable $E\subset[0,V)$. In particular
+$\int_0^Vw(v)\,dv=t_1-t_*$: the integral of $w$ over the branch equals its length, which is finite. Hence
+$\int_{t_*}^{t_1}e^{i\phi}\,dt=e^{i\phi(t_*)}\int_0^Ve^{-iv}w(v)\,dv$.
+
+\emph{Layer cake.} Since $|\phi'|$ increases along the branch, $w$ is nonincreasing and each superlevel set
+$\{w>s\}$ is an initial interval $[0,L(s))$. Write $w(v)=\int_0^\infty\mathbf 1_{\{w>s\}}(v)\,ds$. The integrand is
+nonnegative with $\int_0^V\!\int_0^\infty\mathbf 1_{\{w>s\}}(v)\,ds\,dv=\int_0^Vw=t_1-t_*<\infty$, so Fubini--Tonelli
+applies and
+$\int_0^Ve^{-iv}w(v)\,dv=\int_0^\infty\int_0^{L(s)}e^{-iv}\,dv\,ds$, which has modulus at most
+$\int_0^\infty\min(2,L(s))\,ds$. Since $d(\phi'^2)/dv=-2\phi''\ge2k\gamma$ and $\phi'(t_*)=0$, $w(v)\le(2k\gamma v)^{-1/2}$,
+so $L(s)\le(2k\gamma s^2)^{-1}$, and the bound is $\int_0^\infty\min(2,(2k\gamma s^2)^{-1})\,ds=2/\sqrt{k\gamma}$. The
+branch $(c,t_*]$ is treated identically; the two branches and the factor $\frac12$ give $2/\sqrt{k\gamma}$. No step
+depends on $j/n$; in particular $j=n-1$ is included.
+\end{proof}
+
+\begin{proposition}\label{prop:unit}
+For $|a|=|b|=1$ and all coprime $0<j<n$,
+\[|m(P_{n,j,a,b})-J|\le\frac{4\zeta(3/2)}{\pi\sqrt\gamma\,n^{3/2}}+\frac2{n^3}.\]
+Consequently $m(P)>\log1.231$ for $n\ge24$, where the bound is below $0.04147$, and $m(P)>\log(5/4)$ for $n\ge32$.
+\end{proposition}
+\begin{proof}
+Insert Lemmas~\ref{lem:damped} and~\ref{lem:osc} into \eqref{eq:series}:
+$|m-J|\le\frac2\pi\sum_\ell\frac1{\ell n}\bigl(\frac2{\sqrt{\ell n\gamma}}+\frac{2c}{0.95^2\ell^2n^2}\bigr)$, and
+$\frac{4c\,\zeta(3)}{0.95^2\pi}<2$. The two numerical consequences follow from $\zeta(3/2)<2.62$ and
+Lemma~\ref{lem:mean}; they are checked in interval arithmetic by \texttt{cutoffs.py}.
+\end{proof}
+
+\section{Resultant tests}\label{sec:res}
+Let $R$ be $P$ with all cyclotomic factors removed, with multiplicity, so that $\pm R$ is monic and $M(R)=M(P)$; put
+$D=\deg R$ and assume $D>0$. Let $p$ be prime and $F\in\Z[x]$ monic with only roots of unity as roots. If
+$\bar R\mid\bar F$ in $\mathbb F_p[x]$, then $F=RU+pV$ with $U,V\in\Z[x]$, so $p^D$ divides
+$\Res(R,F)=\pm\prod_{R(\alpha)=0}F(\alpha)$, which is nonzero. More generally, if $F=F_1\cdots F_e$ with each
+$F_i\in\Z[x]$ and $\bar R\mid\bar F_i$, then $p^{eD}\mid\Res(R,F)$. Since $|F(\alpha)|\le\|F\|\max(1,|\alpha|)^{\deg F}$
+with $\|F\|=\max_{|z|=1}|F(z)|$,
+\begin{equation}\label{eq:res}
+eD\log p\le D\log\|F\|+(\deg F)\,m(P).
+\end{equation}
+
+\emph{One binomial.} Suppose $\bar R\mid1\pm x^N$. Modulo $3$ take $F=1\pm x^N$ ($e=1$, $\|F\|=2$), giving
+$m(P)\ge\log(3/2)\,D/N$. Modulo $2$ take $F=H(x^N)$ with $H(z)=(1+z^2)(1-z)^4(1+z)^4$: each of the nine factors is
+divisible by $1+z$ modulo $2$, $\deg F=10N$ and $\|H\|=512/(25\sqrt5)$, giving $m(P)\ge\frac{\log5}4\,D/N$. Both
+constants exceed $\frac25$.
+
+\emph{Two binomials modulo $2$.} Let $u=n-j$, $v=n+j$, $B=(1-x^u)(1-x^v)$ and $\bar R\mid\bar B$. For $k=2^sh$ with $h$
+odd, $1-y^{k}=(1-y^h)\prod_{i<s}(1+y^{h2^i})$ gives
+$B(x^k)=B(x^h)\prod_{i<s}(1+x^{uh2^i})(1+x^{vh2^i})$, a product of $s+1$ integer polynomials each divisible by $\bar B$
+modulo $2$. Let $H(z)=\prod_{k\in\{2,4,6,8\}}(1-z^k)^{c_k}$ with $(c_2,c_4,c_6,c_8)=(28,40,8,12)$. Then
+$H(x^u)H(x^v)=\prod_kB(x^k)^{c_k}$ is a product of $e=\sum_kc_k(1+v_2(k))=240$ such factors, of degree $360\cdot2n$, and
+$\|H(x^u)H(x^v)\|\le\|H\|^2$ with $\|H\|\le\sum_i|H_i|=33\,588\,278\,610\,921\,592<2^{55}$. By \eqref{eq:res},
+$m(P)\ge130\log2\cdot D/(720n)>D/(8n)$, since $130\log2>90$.
+
+\emph{Two binomials modulo $3$.} Suppose $\bar R\mid\bar B$ with $B=(1\pm x^u)(1\pm x^v)$. Take $F_1=B(x)$ and
+$F_2=B(x^3)/B(x)\in\Z[x]$; modulo $3$, $\bar F_2=\bar B^2$. Then $F_1F_2=B(x^3)$ has $\|\cdot\|\le4$ and degree $6n$, and
+\eqref{eq:res} with $e=2$ gives $m(P)\ge2\log(3/2)\,D/(6n)>D/(8n)$.
+
+\section{Coefficients with $|ab|>1$}\label{sec:big}
+\begin{lemma}[Torsion]\label{lem:tors}
+Let $|ab|>1$ and $n\ge12$. Every root of unity $z$ with $P_{n,j,a,b}(z)=0$ satisfies $z^{12}=1$; only $z=\pm1$ can be a
+multiple root, and then with multiplicity exactly $2$. Consequently $D\ge2n-4$, and $D\ge2n-6$ when $a,b$ are both even.
+\end{lemma}
+\begin{proof}
+Let $z=e^{it}$ be a root and put $X=2\cos nt$, $Y=2\cos jt$, so $X+aY+b=0$ and
+$\sgn(ab)Y=(-bX-b^2)/|ab|\le(2|b|-b^2)/|ab|=(2-|b|)/|a|\le\frac12$; the last step uses $|ab|>1$. The same holds at every
+Galois conjugate of $z$. Let $w=\sgn(ab)z^j$, of order $h$. Every conjugate of $w+w^{-1}$ is at most $\frac12$, while
+$2\cos(2\pi/h)$ is one of them, so $h\le4$. Hence $Y\in\Z$, then $X=-aY-b\in\Z$, so $z^n$ and $z^j$ have orders in
+$\{1,2,3,4,6\}$ and $z^{12}=1$ because $\gcd(n,j)=1$.
+
+On the circle $x^{-n}P(x)=f(t):=2\cos nt+2a\cos jt+b$, and the multiplicity of $z$ equals the order of vanishing of $f$.
+A multiple root satisfies $f'(t)=0$, i.e.\ $n\sin nt=-aj\sin jt$. Since $X,Y\in\Z$, the nonzero values of $|\sin nt|$
+and $|\sin jt|$ lie in $\{\frac{\sqrt3}2,1\}$. If both are nonzero their ratio is rational only when it is $\pm1$, which
+gives $n=|a|j$, impossible for $\gcd(n,j)=1$ and $n\ge12>|a|$. If one vanishes so does the other, so $z^n,z^j\in\{\pm1\}$
+and $z=\pm1$. There $f''=-2n^2\cos nt-2aj^2\cos jt$ vanishes only if $n^2=|a|j^2$, again impossible; so the multiplicity is
+exactly $2$.
+
+Therefore the loss $2n-D$ depends only on $(n\bmod12,\,j\bmod12)$ and $(a,b)$. Over the $96$ residue pairs with
+$\gcd(n,j,12)=1$ and the $108$ coefficient pairs with $|a|\le4$, $|b|\le7$, $|ab|>1$, the losses $0,2,4,6$ occur
+$7768,2360,232,8$ times, and loss $6$ only when $a,b$ are both even. This table was computed in two independent ways:
+exactly in $\Z[\sqrt3]$ at the twelfth roots of unity (\texttt{check.py}), and by factoring every $P_{n,j,a,b}$ with
+$12\le n\le47$ over $\Z$ (\texttt{proofcheck.py}), a range that meets all $96$ residue pairs.
+\end{proof}
+
+\begin{proposition}\label{prop:big}
+For $|ab|>1$ and $n\ge12$, $m(P)>(2n-4)/(8n)\ge5/24>\log1.231$. For $n\ge19$, $m(P)>17/76>\log(5/4)$.
+\end{proposition}
+\begin{proof}
+In each case $\bar R\mid\bar P$ modulo the prime used.
+(i) $a,b$ even: modulo $2$, $\bar P=1+x^{2n}$; one binomial gives $m>\frac25\cdot\frac{2n-6}{2n}\ge\frac3{10}$.
+(ii) $a$ odd, $b$ even: modulo $2$, $\bar P=(1+x^u)(1+x^v)$; two binomials modulo $2$.
+(iii) $a$ even, $b$ odd: modulo $2$, $\bar P=1+x^n+x^{2n}$ divides $1+x^{3n}$; one binomial with $N=3n$ gives
+$m>\frac25\cdot\frac D{3n}>\frac D{8n}$.
+(iv) $|a|=3$, $b$ odd: modulo $3$, $\bar P=1+bx^n+x^{2n}$, which equals $1+x^{2n}$ if $3\mid b$ and divides
+$1-\epsilon x^{3n}$ if $b\equiv\epsilon\in\{\pm1\}$; one binomial with $N\le3n$.
+(v) $|a|=1$, $|b|=3$: modulo $3$, $\bar P=(1+ax^u)(1+ax^v)$; two binomials modulo $3$.
+(vi) $|a|=1$, $|b|\in\{5,7\}$: on $|x|=1$, $|P|=y:=|b|+\sgn(b)(2\cos n\theta+2a\cos j\theta)\in[|b|-4,|b|+4]$, and $y$ has
+mean $|b|$. Since $\log$ is concave, $\log y$ lies above the chord through $(|b|\pm4,\log(|b|\pm4))$, so
+$m(P)\ge\frac12\log(b^2-16)\ge\log3$.
+These cases are exhaustive. In (ii)--(v) the bound is at least $D/(8n)$, and $D\ge2n-4$ by Lemma~\ref{lem:tors}.
+\end{proof}
+
+\section{Four terms}\label{sec:four}
+Let $f=x^d+ax^{d-e}+\sigma ax^e+\sigma$ with $|a|\in\{2,3\}$, $\gcd(d,e)=1$, $0<2e<d$. For a root of unity $z$ with
+$f(z)=0$, $z^d+\sigma=-az^e(z^{d-2e}+\sigma)$, and the same holds at every conjugate.
+
+If $z^{d-2e}=-\sigma$, then $z^d=-\sigma$ and $z^{2e}=1$. If $d$ is odd, $\gcd(d,2e)=1$ and $z=\pm1$. If $d$ is even, $e$
+is odd and $z^2=\pm1$; $z^2=-1$ would give $z^{2e}=-1$, so again $z=\pm1$.
+
+Otherwise $w=z^{d-2e}+\sigma$ is a nonzero algebraic integer all of whose conjugates satisfy $|a|\,|w'|\le2$. Its norm is
+a nonzero integer, so $|a|=2$ and $|w'|=1$ for every conjugate; then $|z^d+\sigma|=2$, so $z^d=\sigma$, and
+$|\sigma z^{d-2e}+1|=1$, so $\sigma z^{d-2e}=\omega$ is a primitive cube root of unity. Hence $z^{2e}=\bar\omega$ and
+$z^{2d}=1$, so $z^{\gcd(6e,2d)}=1$ and $z^6=1$. Such a root is simple: if $f(z)=zf'(z)=0$ and $z^d=\sigma$, put
+$B=az^{d-e}$ and $C=\sigma az^e$; then $B+C=-2\sigma$ and $(d-e)B+eC=-d\sigma$, whence $(d-2e)(B+\sigma)=0$ and $|a|=|B|=1$,
+a contradiction.
+
+A nonzero root of a polynomial with four terms has multiplicity at most $3$ (the Vandermonde matrix of the four
+exponents is invertible). So the cyclotomic part of $f$ has degree at most $3+3+4=10$, $D\ge d-10$, and the one-binomial
+test modulo $|a|$, for which $\bar f=x^d+\sigma$, gives $m(f)>\frac25(d-10)/d$. This exceeds $\log1.231$ for $d\ge22$ and
+$\log(5/4)$ for $d\ge23$. (Factoring every case with $d\le80$ shows the loss is in fact at most $4$;
+\texttt{fourterm\_torsion.py}.)
+
+\section{Finite verification}\label{sec:fin}
+For a threshold $T$ there remain: four terms with $d$ below the cutoff of \S\ref{sec:four}, unit five-term
+coefficients with $n$ below the cutoff of Proposition~\ref{prop:unit}, and $|ab|>1$ with $n$ below the cutoff of
+Proposition~\ref{prop:big}, all inside the coefficient box of \S\ref{sec:red}.
+
+\begin{center}\small
+\begin{tabular}{lcccccc}
+\toprule
+$T$ & four terms & unit & $|ab|>1$ & cases & signed rows in $(1,T]$ & values\\
+\midrule
+$1.23$ & $d\le21$ & $n\le23$ & $n\le11$ & $552+5112$ & 18 & 7\\
+$5/4$ & $d\le23$ & $n\le32$ & $n\le18$ & $680+12200$ & 34 & 15\\
+\bottomrule
+\end{tabular}
+\end{center}
+The cutoffs are certified in interval arithmetic (\texttt{cutoffs.py}) from Lemma~\ref{lem:mean}, not from the
+numerical value of $J$; the ranges at $5/4$ include one more value of $d$ and of $n$ than necessary. Three programs
+were used.
+\begin{enumerate}
+\item \texttt{check.py} (Python standard library, exact integer arithmetic), at $T=1.23$: Graeffe root squaring
+certifies $M>T$; exact division removes cyclotomic factors; for the remaining rows the circle roots are counted by sign
+changes of trace polynomials, and for nonreal exterior pairs the polynomial whose roots are the products
+$\alpha_i\alpha_j$ is formed by Newton's identities, which isolates $|\alpha|^2=M(P)$.
+\item \texttt{screen.py}, at $T=5/4$: exact root squaring and cyclotomic division, then Arb enclosures of the
+residual measures.
+\item \texttt{enumerate.py}, written independently of both, at $T=1.23$, $1.231$ and $5/4$: factorisation over $\Z$ with
+FLINT, an exact cyclotomic test, and Arb root enclosures with the working precision raised until every measure is
+separated from $1$ and from $T$. Values are identified by equality of the noncyclotomic parts up to $x\mapsto-x$;
+distinct values have disjoint enclosures.
+\end{enumerate}
+At $T=5/4$ the last two agree case by case: $674+12146$ cases exceed $5/4$, $6+20$ have measure one, and the remaining
+$34$ signed rows fall into the fifteen classes of Table~\ref{tab:list}. At $T=1.23$ all three agree, with $18$ signed rows
+in seven classes. The checker \texttt{check.py} is also tested against deliberate corruptions: each of $33$ altered
+copies (\texttt{adverse.py}, \texttt{mutations.py}) is rejected by a named test, except two documented equivalent
+alterations whose effect is re-verified by an independent check. As a check on the reduction, an unreduced search over every polynomial with at most five terms, degree
+at most $13$ and coefficients in $[-2,2]$ finds no measure in $(1,1.2305]$ other than rows $1$, $4$ and $8$.
+
+\begin{proof}[Proof of Theorems~\ref{thm:min} and~\ref{thm:list}]
+By \S\ref{sec:red} and Lemma~\ref{lem:end}, a polynomial with $1<M(P)\le5/4$ is, up to a monomial factor, sign and
+$x\mapsto x^g$, either a four-term polynomial or some $P_{n,j,a,b}$ in the coefficient box.
+Sections~\ref{sec:unit}--\ref{sec:four} exclude all of these outside the finite ranges, and \S\ref{sec:fin}
+classifies the rest. The smallest value is row~1, whose rows are $F_1(\pm x)$ and $F_2(\pm x)$ with $F_1=L\Phi_6$ and
+$F_2=L\Phi_{10}$; undoing the reductions gives the equality cases.
+\end{proof}
+
+\section{Several variables}\label{sec:multi}
+For $r\in\Z^k$ let $q(r)=\min\{\|h\|_\infty:0\ne h\in\Z^k,\ h\cdot r=0\}$. Lawton~\cite{Lawton83}, solving a problem of Boyd, proved
+that for every $P\in\mathbb C[x_1^{\pm1},\dots,x_k^{\pm1}]$,
+$m(P(x^{r_1},\dots,x^{r_k}))\to m(P)$ as $q(r)\to\infty$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:multi}]
+Let $E\subset\Z^k$ be the support of $P$. Two exponents $e\ne e'$ in $E$ give the same exponent under
+$x_i\mapsto x^{r_i}$ exactly when $(e-e')\cdot r=0$, and then $q(r)\le\|e-e'\|_\infty$. So once
+$q(r)>\max_{e,e'\in E}\|e-e'\|_\infty$ there is no collision, and after multiplication by a monomial
+$P_r=P(x^{r_1},\dots,x^{r_k})$ is a one-variable integer polynomial with exactly the coefficients of $P$, in particular
+with at most five terms. Vectors with $q(r)\to\infty$ exist: for $r=(1,N,\dots,N^{k-1})$, $h\cdot r=0$ with
+$\|h\|_\infty<N/2$ forces $h=0$ by uniqueness of base-$N$ expansions with balanced digits.
+
+If $m(P)>0$, then $m(P_r)>0$ once $q(r)$ is large, so $m(P_r)\ge\log\lambda_L$ by Theorem~\ref{thm:min}; letting
+$q(r)\to\infty$ gives $m(P)\ge\log\lambda_L$. If $1<M(P)<5/4$, then $M(P_r)\in(1,5/4)$ once $q(r)$ is large, and by
+Theorem~\ref{thm:list} such values form a finite set; a convergent sequence in a finite set is eventually constant, so
+$M(P)$ is one of the fifteen values. Since no value lies in $[1.2487,5/4)$, every closed interval $(1,T]$ with $T<5/4$ is
+covered, in particular $T=1.23$, $1.231$ and $1.249$. (Convergence alone would not decide a closed endpoint without such
+a gap above it.)
+\end{proof}
+
+\section{Relation to earlier work}\label{sec:lit}
+Smyth~\cite{Smyth71} proved $M\ge\theta_0$ for nonreciprocal algebraic integers, and Akhtari and Vaaler~\cite{AV}
+bounded coefficients in terms of $M$ and the number of monomials; both are used in \S\ref{sec:red}.
+Dobrowolski~\cite[Prop.~2]{Dob06} settled monic quadrinomials. Dobrowolski and Smyth~\cite[Thm.~2]{DS} proved that the
+logarithmic measures of integer Laurent polynomials with at most $k$ terms form a closed set in which $0$ is isolated;
+Theorem~\ref{thm:min} and Corollary~\ref{cor:multi} make the gap explicit for $k=5$. El-Serafy and McKee~\cite{ESM} studied small measures of
+monic reciprocal polynomials with bounded shortness and house bounded below; for shortness five and house at least
+$1.01$ they report a complete list, and their Table~1 contains the Salem values below $1.23$. McKee and
+Smyth~\cite{MS} determined the seventeen Salem polynomials of length five; their table contains rows $1$--$4$, $8$ and
+$9$ of Table~\ref{tab:list}. Chen~\cite{Chen} introduced $b(k)$ and proved $b(5)\le\log\lambda_L$.
+
+The contributions here are: the lower bound for support size five with coefficients of any size and no restriction on
+the house; measures of reducible polynomials taken as a whole; the inclusion of non-Salem values (rows $5$--$7$ and
+$10$--$15$, with two or three exterior roots); the complete list up to $5/4$; and the transfer to several variables.
+No priority is claimed for individual values in Table~\ref{tab:list}.
+
+\section*{Reproducibility}
+The programs named above, their expected outputs and SHA-256 checksums accompany this paper (release 1.0.0). They
+require Python~3.12 and python-flint~0.9.0; \texttt{check.py} uses only the standard library.
+
+\section*{Acknowledgements}
+The author acknowledges the assistance of AI tools (ChatGPT and Claude) in mathematical exploration, verification and
+manuscript preparation, and takes responsibility for the final content. AI-assisted checks are not peer review; this
+preprint has not been refereed.
+
+\begin{thebibliography}{99}
+\bibitem{AV} S.~Akhtari and J.~D.~Vaaler, \emph{Lower bounds for Mahler measure that depend on the number of monomials},
+Int.\ J.\ Number Theory 15 (2019), 1425--1436, doi:10.1142/S1793042119500805; theorem numbering as in arXiv:1810.12413v1.
+\bibitem{Chen} S.~Chen, \emph{A polynomial sparsity bound for Mahler measure}, preprint, version 1.0.0 (2026), Zenodo,
+doi:10.5281/zenodo.25393550; section numbering as in the source revision d4adaf07.
+\bibitem{Dob06} E.~Dobrowolski, \emph{Mahler's measure of a polynomial in terms of the number of its monomials}, Acta
+Arith.\ 123 (2006), 201--231, doi:10.4064/aa123-3-1.
+\bibitem{DS} E.~Dobrowolski and C.~Smyth, \emph{Mahler measures of polynomials that are sums of a bounded number of
+monomials}, Int.\ J.\ Number Theory 13 (2017), 1603--1610, doi:10.1142/S1793042117500907.
+\bibitem{ESM} M.~El-Serafy and J.~McKee, \emph{Small Mahler measures with bounds on the house and shortness}, Canad.\
+Math.\ Bull.\ 68 (2025), 603--619, doi:10.4153/S0008439524000900.
+\bibitem{Lawton83} W.~M.~Lawton, \emph{A problem of Boyd concerning geometric means of polynomials}, J.\ Number Theory
+16 (1983), 356--362, doi:10.1016/0022-314X(83)90063-X.
+\bibitem{MS} J.~McKee and C.~Smyth, \emph{Short Salem polynomials}, arXiv:2605.19013 (2026).
+\bibitem{Smyth71} C.~J.~Smyth, \emph{On the product of the conjugates outside the unit circle of an algebraic integer},
+Bull.\ London Math.\ Soc.\ 3 (1971), 169--175, doi:10.1112/blms/3.2.169.
+\bibitem{SmythSurvey} C.~Smyth, \emph{The Mahler measure of algebraic numbers: a survey}, in: Number Theory and
+Polynomials, London Math.\ Soc.\ Lecture Note Ser.\ 352, Cambridge Univ.\ Press, 2008, 322--349,
+doi:10.1017/CBO9780511721274.021.
+\end{thebibliography}
+\end{document}

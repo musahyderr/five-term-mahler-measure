@@ -1,0 +1,7 @@
+__pycache__/
+*.actual.txt
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz

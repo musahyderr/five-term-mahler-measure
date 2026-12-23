@@ -1,0 +1,40 @@
+threshold 123/100  ranges: four d<=21, unit n<=23, other n<=11  (time)
+  4-term above      546
+  4-term one        282
+  5-term above      5074
+  5-term below      18
+  5-term one        20
+distinct noncyclotomic parts below threshold: 7
+  M in [1.17628081826, 1.17628081826]  exterior roots 1  rows 4
+     core [((1, -1, 0, 1, -1, 1, -1, 1, 0, -1, 1), 1)]
+      ('5', 6, 1, -1, -1) below
+      ('5', 6, 1, 1, -1) below
+      ('5', 7, 4, -1, -1) below
+      ('5', 7, 4, 1, 1) below
+  M in [1.20002652399, 1.20002652399]  exterior roots 1  rows 2
+     core [((1, 0, 0, -1, -1, 0, 0, 1, 0, 0, -1, -1, 0, 0, 1), 1)]
+      ('5', 10, 9, -1, -1) below
+      ('5', 10, 9, 1, -1) below
+  M in [1.20261674369, 1.20261674369]  exterior roots 1  rows 2
+     core [((1, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, -1, 0, 1), 1)]
+      ('5', 7, 5, -1, -1) below
+      ('5', 7, 5, -1, 1) below
+  M in [1.21639166114, 1.21639166114]  exterior roots 1  rows 4
+     core [((1, 0, 0, 0, -1, -1, -1, 0, 0, 0, 1), 1)]
+      ('5', 5, 1, -1, -1) below
+      ('5', 5, 1, -1, 1) below
+      ('5', 9, 8, -1, -1) below
+      ('5', 9, 8, 1, 1) below
+  M in [1.22427890722, 1.22427890722]  exterior roots 2  rows 2
+     core [((1, -1, 0, 1, -1, 0, 1, -1, 1, -1, 1, 0, -1, 1, 0, -1, 1), 1)]
+      ('5', 9, 1, 1, -1) below
+      ('5', 9, 1, 1, 1) below
+  M in [1.22550342410, 1.22550342410]  exterior roots 2  rows 2
+     core [((1, -1, 0, 0, 1, 0, -1, 0, 0, 1, 0, 0, -1, 0, 1, 0, 0, -1, 1), 1)]
+      ('5', 11, 7, 1, -1) below
+      ('5', 11, 7, 1, 1) below
+  M in [1.22778555869, 1.22778555869]  exterior roots 2  rows 2
+     core [((1, -1, 1, 0, -1, 1, -1, 1, -1, 0, 1, -1, 1), 1)]
+      ('5', 9, 2, -1, 1) below
+      ('5', 9, 2, 1, -1) below
+overlapping neighbouring groups (equality not decided): []

@@ -1,0 +1,24 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "The Mahler measure of integer polynomials with at most five terms",
+  "creators": [
+    {
+      "name": "Hyder, Musa",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0005-4038-0305"
+    }
+  ],
+  "description": "<p>Preprint (version 1.0.0, not peer reviewed) with verification programs.</p><p>For a nonzero integer polynomial P with at most five nonzero coefficients, of any degree and coefficient size, reducible or not, we prove that M(P) &gt; 1 implies M(P) &ge; Lehmer's number 1.17628..., determine the equality cases, and determine all fifteen values of M(P) in (1, 5/4], seven of them in (1, 1.23]. No restriction on the house and no Salem hypothesis is imposed. Via Lawton's specialisation theorem the bound and the list below 5/4 extend to integer Laurent polynomials in several variables; in Chen's notation b(5) = log of Lehmer's number.</p><p>The archive contains the LaTeX source, the PDF, exact and interval-arithmetic verification programs (Python 3.12, python-flint 0.9.0) with expected outputs, and SHA-256 checksums.</p><p>The author acknowledges the assistance of AI tools (ChatGPT and Claude) in mathematical exploration, verification and manuscript preparation, and takes responsibility for the final content. AI-assisted checks are not peer review.</p>",
+  "keywords": [
+    "Mahler measure",
+    "Lehmer's problem",
+    "sparse polynomials",
+    "Salem numbers",
+    "number theory"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "notes": "Correspondence may be sent to musahyder7@gmail.com. The manuscript and documentation use CC BY 4.0; the Python and shell scripts use the MIT licence. See LICENSE."
+}

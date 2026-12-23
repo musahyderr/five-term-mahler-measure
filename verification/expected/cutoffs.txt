@@ -1,0 +1,6 @@
+T = 123/100: unit n >= 24, |ab| > 1 n >= 12, four-term d >= 22; caps {'trinomial |a| <=': 2, 'four |a| <=': 3, 'five |a| <=': 4, 'five |b| <=': 7}; Smyth margin True
+   finite ranges to enumerate: unit n <= 23, other n <= 11, four-term d <= 21
+T = 1231/1000: unit n >= 24, |ab| > 1 n >= 12, four-term d >= 22; caps {'trinomial |a| <=': 2, 'four |a| <=': 3, 'five |a| <=': 4, 'five |b| <=': 7}; Smyth margin True
+   finite ranges to enumerate: unit n <= 23, other n <= 11, four-term d <= 21
+T = 5/4: unit n >= 32, |ab| > 1 n >= 19, four-term d >= 23; caps {'trinomial |a| <=': 2, 'four |a| <=': 3, 'five |a| <=': 4, 'five |b| <=': 7}; Smyth margin True
+   finite ranges to enumerate: unit n <= 31, other n <= 18, four-term d <= 22

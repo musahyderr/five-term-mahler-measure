@@ -1,0 +1,2 @@
+four-term d <= 80: torsion-degree histogram {0: 1154, 1: 4904, 2: 1492, 3: 304, 4: 2}, worst (4, (4, 1, -2, -1))
+violations of order | 6 / simplicity / multiplicity <= 3: none

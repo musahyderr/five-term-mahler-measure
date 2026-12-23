@@ -1,0 +1,3 @@
+PASS direct balls, all rows {'extra': 4428, 'above': 5074, 'torsion': 20, 'unit': 684}
+PASS intervals and cores [(117628081, 4), (120002652, 2), (120261674, 2), (121639166, 4), (122427890, 2), (122550342, 2), (122778555, 2)]
+PASS 18 signed rows in nine pairs, minimum attained by Lehmer core

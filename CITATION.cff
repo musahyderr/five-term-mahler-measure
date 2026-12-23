@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using these results or verification programs."
+type: software
+title: "The Mahler measure of integer polynomials with at most five terms — manuscript and verification programs"
+authors:
+  - family-names: "Hyder"
+    given-names: "Musa"
+    affiliation: "Independent Researcher"
+    email: "musahyder7@gmail.com"
+    orcid: "https://orcid.org/0009-0005-4038-0305"
+version: "1.0.0"
+date-released: "RELEASE-DATE"
+license: MIT
+repository-code: "https://github.com/musahyderr/five-term-mahler-measure"
+keywords:
+  - "Mahler measure"
+  - "Lehmer's problem"
+  - "sparse polynomials"
+  - "Salem numbers"
+  - "number theory"
+preferred-citation:
+  type: unpublished
+  title: "The Mahler measure of integer polynomials with at most five terms"
+  authors:
+    - family-names: "Hyder"
+      given-names: "Musa"
+      affiliation: "Independent Researcher"
+      orcid: "https://orcid.org/0009-0005-4038-0305"
+  year: RELEASE-YEAR
+  version: "1.0.0"
+  license: CC-BY-4.0
+  notes: "Preprint, version 1.0.0. Not peer reviewed."
