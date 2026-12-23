@@ -88,4 +88,5 @@ The manuscript, LaTeX source and documentation are licensed under CC BY 4.0; the
 
 ## Acknowledgements
 
-The author acknowledges the assistance of AI tools (ChatGPT and Claude) in mathematical exploration, verification and manuscript preparation, and takes responsibility for the final content. AI-assisted checks are not peer review.
+The author acknowledges the assistance of AI tools in mathematical exploration, verification and manuscript preparation, and takes responsibility for the final content. AI-assisted checks are not peer review.
+Authors personal statement: one of the finest and most clean statements i have ever used please be sure to tell me more ideas on this! one step closer to the unsolved 90+ conj.
