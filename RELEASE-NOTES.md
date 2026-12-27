@@ -1,5 +1,9 @@
 # Release notes
 
+## v1.1.0 · 27 December 2026
+
+The revised preprint corrects the Fourier root phase and the even-even torsion exception. It adds an integer disk certificate and a sharp noncollinear bound that covers the multivariable endpoint. The univariate minimum and fifteen values are unchanged. The new verification package includes all 12,880 cases and supplementary checks.
+
 ## v1.0.0
 
 This is the first public version of the preprint *The Mahler measure of integer polynomials with at most five terms*.
