@@ -1,5 +1,11 @@
 # Release notes
 
+## v1.2.0 · 28 December 2026
+
+This revision cites Xuchen Zhang's [Theorem 1](https://hexagonmath.org/pdf/2612.06293), which gives the same five-term minimum and equality cases. It explains how to obtain the full list through 5/4, why the finite root counts are exhaustive, and why the endpoint in several variables needs a separate argument.
+
+The theorem statements, tables, verification code, certificate data and expected outputs are unchanged from [v1.1.0](https://doi.org/10.5281/zenodo.25680311). This is a preprint and has not been peer reviewed.
+
 ## v1.1.0 · 27 December 2026
 
 The revised preprint corrects the Fourier root phase and the even-even torsion exception. It adds an integer disk certificate and a sharp noncollinear bound that covers the multivariable endpoint. The univariate minimum and fifteen values are unchanged. The new verification package includes all 12,880 cases and supplementary checks.

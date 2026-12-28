@@ -8,8 +8,8 @@ authors:
     affiliation: "Independent Researcher"
     email: "musahyder7@gmail.com"
     orcid: "https://orcid.org/0009-0005-4038-0305"
-version: "1.1.0"
-date-released: "2026-12-27"
+version: "1.2.0"
+date-released: "2026-12-28"
 license: MIT
 repository-code: "https://github.com/musahyderr/five-term-mahler-measure"
 keywords:
@@ -28,6 +28,6 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0005-4038-0305"
   year: 2026
   url: "https://github.com/musahyderr/five-term-mahler-measure"
-  version: "1.1.0"
+  version: "1.2.0"
   license: CC-BY-4.0
-  notes: "Preprint, version 1.1.0. Not peer reviewed."
+  notes: "Preprint, version 1.2.0. Not peer reviewed."

@@ -3,7 +3,7 @@
 
 ### 📄 [Read the full paper (PDF)](paper/five-term.pdf)
 
-**Musa Hyder** · Independent Researcher · ORCID [0009-0005-4038-0305](https://orcid.org/0009-0005-4038-0305) · version 1.1.0 · 27 December 2026
+**Musa Hyder** · Independent Researcher · ORCID [0009-0005-4038-0305](https://orcid.org/0009-0005-4038-0305) · version 1.2.0 · 28 December 2026
 
 Correspondence: musahyder7@gmail.com
 
@@ -22,6 +22,10 @@ Let `P` be a nonzero integer polynomial with at most five nonzero coefficients. 
 
 No lower bound on the house is assumed, and no Salem hypothesis. Nine of the fifteen values have two or three roots outside the unit circle.
 
+## Related work
+
+Xuchen Zhang, [*A sharp Mahler measure bound for integer polynomials with at most five nonzero terms*](https://hexagonmath.org/pdf/2612.06293), Theorem 1, obtains the same minimum and equality cases. Here the classification continues through 5/4 and includes Laurent polynomials in several variables. Section 9 discusses the overlap and earlier results.
+
 ## Reproduce the revised paper
 
 Download the [verification package](verification/Hyder-five-term-reproducibility.zip) and extract it into an empty folder. From that folder run
@@ -32,7 +36,7 @@ Python 3.10 or later is sufficient. The expected final line is
 
     PASS 12880 cases, 34 signed rows, 15 disjoint values
 
-The package includes the matching PDF and source, exact checks, both tables, expected outputs and supplementary checks. Its README explains dependencies and proof scope. The review-copy label records the manuscript’s status. Earlier scripts directly under verification/ remain available for reproducing version 1.0.0.
+The package includes the matching PDF and source, exact checks, both tables, expected outputs and supplementary checks. Its README explains dependencies and proof scope. Use the check.py inside the ZIP for the complete classification. The separate scripts directly under verification/ reproduce version 1.0.0.
 
 ## Build and verify
 
@@ -40,9 +44,9 @@ Run pdfLaTeX three times on [five-term.tex](paper/five-term.tex) in the paper di
 
 ## Citation
 
-Musa Hyder, *The Mahler measure of integer polynomials with at most five terms*, revised preprint, version 1.1.0 (27 December 2026).
+Musa Hyder, *The Mahler measure of integer polynomials with at most five terms*, revised preprint, version 1.2.0 (28 December 2026).
 
-[Zenodo version 1.0.0](https://doi.org/10.5281/zenodo.25564683) predates the revised certificate and multivariable argument.
+[Zenodo version 1.1.0](https://doi.org/10.5281/zenodo.25680311) contains the same verification programs, certificate data and expected outputs. [Zenodo version 1.0.0](https://doi.org/10.5281/zenodo.25564683) predates the revised certificate and multivariable argument.
 
 ## Licence
 
@@ -52,5 +56,6 @@ The manuscript, LaTeX source and documentation are licensed under CC BY 4.0; the
 
 I thank Shiwei Chen (Nanjing Tech University) for comments on an earlier proof outline, an independent check of the original finite cases through 1.23, and an observation about the multivariable extension via Boyd–Lawton specialization. That check did not cover the full proof or the extended list up to 5/4.
 
-The author acknowledges the assistance of AI tools in mathematical exploration, verification and manuscript preparation, and takes responsibility for the final content. AI-assisted checks are not peer review.
-Authors personal statement: one of the finest and most clean statements i have ever used please be sure to tell me more ideas on this! one step closer to the unsolved 90+ conj.
+The author used AI tools for mathematical exploration, proof development, programming, verification and manuscript preparation, and takes responsibility for the final content.
+
+Comments and suggestions about the argument are welcome. The result concerns polynomials with at most five terms. Lehmer's problem in general remains open.
